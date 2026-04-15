@@ -4,11 +4,62 @@
   <head>
     <meta charset="utf-8">
     <title>Change Calculator</title>
+    <link rel="stylesheet" href="/style.css">
   </head>
   <body>
-    <!-- Write your markup here -->
+    <div class="container">
+        <div class="calculator">
+          <h1>Change Calculator</h1>
+            <form action="#">
+                <div class="display">
+                  <label for="">How much is due for the sale
+                    <input type="number" class="item-amount" id="customer-price" name="display" >
+                  </label>
+                  <label for="">How much is has the customer given you
+                    <input type="number" class="customer-amount" id="customer-price" name="display"  >
+                  </label>
+                    
+                    
+                </div>
+                <div class="btn-display">
+                  <label for="quaters">Quaters
+                    <input type="number" class="quaters" id="dollar" value="" >
+                  </label>
+                  <label for="dimes">Dimes
+                    <input type="number" class="dimes" id="dollar" value="" >
+                  </label>
+                  <label for="nickels">Nickels
+                    <input type="number" class="nickels" id="dollar" value="" >
+                  </label>
+                  <label for="pennies">Pennies 
+                    <input type="text" class="pennies" id="dollar" value="" >
+                  </label>
+                  
+                </div>
+                
+                <div class="btn">
+                  <label for="button">
+                      <input type="button" class="button" value="Calculate"  style="width: 140px;">
+                    </label>
+                    <label for="dollar">Dollars
+                      <input type="number" class="dollar"  id="dollar" style="width: 500px;">
+                    </label>
+                   <label for="Reset-button">
+                      <input type="reset" class="button" value="Reset"  style="width: 140px;">
+                    </label>
+                    
+                    
+                    
+                </div>
 
-    <!-- Don't forget to add your <script> tag here -->
-
+                
+                
+            </form>
+            
+        </div>
+       
+          
+    </div>
+    <script src="/main.js"></script>
   </body>
 </html>
